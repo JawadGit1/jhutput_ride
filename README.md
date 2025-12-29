@@ -1,213 +1,207 @@
-# Jhutput Ride 🚗
+JHUTPUT Ride 🚲
 
-A modern, cross-platform ride-sharing application built with Flutter and Firebase. This app enables users to post ride offers, find available rides, and connect with other travelers for shared transportation.
+A peer-to-peer bike-sharing and ride-booking application built using Flutter and Firebase. JHUTPUT Ride enables bike owners to rent out their bikes and riders to book nearby bikes for short-distance travel at affordable, distance-based fares.
 
-## ✨ Features
+This project is developed as an academic and entrepreneurship project, with an initial city-focused launch in Sukkur, Pakistan.
 
-### 🎯 Core Functionality
-- **User Authentication**: Secure email/password authentication with Firebase Auth
-- **Ride Offers**: Users can post ride offers with details like destination, departure time, and available seats
-- **Ride Search**: Browse and search for available ride offers from other users
-- **Real-time Updates**: Live updates of ride offers using Cloud Firestore
-- **User Profiles**: Manage personal information and view ride history
+✨ Features
+🎯 Core Functionality
 
-### 🎨 UI/UX
-- **Modern Design**: Clean, Material Design 3 interface with custom color schemes
-- **Dark Mode**: Toggle between light and dark themes
-- **Responsive Layout**: Works seamlessly across mobile, tablet, and desktop
-- **Custom Fonts**: Beautiful typography using Google Fonts (Inter)
-- **Smooth Animations**: Polished user experience with smooth transitions
-- **Splash Screen**: Professional app launch experience
+User Authentication
+Secure email/password login using Firebase Authentication.
 
-### 🌐 Platform Support
-- ✅ Android
-- ✅ iOS
-- ✅ Web
-- ✅ Windows
-- ✅ macOS
-- ✅ Linux
+Rider & Bike Owner Roles
 
-## 📱 Screenshots
+Riders can search and book nearby bikes
 
-_Add your app screenshots here_
+Owners can list their bikes and manage availability
 
-## 🚀 Getting Started
+Distance-Based Fare System
+Fare calculated based on travel distance.
 
-### Prerequisites
+Offline Cash Payment
+No digital wallet required in the initial phase.
 
-Before you begin, ensure you have the following installed:
-- [Flutter SDK](https://flutter.dev/docs/get-started/install) (3.10.3 or higher)
-- [Dart SDK](https://dart.dev/get-dart) (included with Flutter)
-- [Firebase CLI](https://firebase.google.com/docs/cli) (optional, for Firebase management)
-- A code editor (VS Code, Android Studio, or IntelliJ IDEA)
+Real-Time Data
+Live bike availability and bookings via Cloud Firestore.
 
-### Installation
+User Profiles
+Manage personal details and booking history.
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/yourusername/jhutput_ride.git
-   cd jhutput_ride
-   ```
+🎨 UI / UX
 
-2. **Install dependencies**
-   ```bash
-   flutter pub get
-   ```
+Clean and minimal Flutter UI
 
-3. **Configure Firebase**
-   
-   ⚠️ **Important**: This repository does not include Firebase configuration files for security reasons.
-   
-   You need to set up your own Firebase project:
-   - Follow the detailed instructions in [FIREBASE_SETUP.md](FIREBASE_SETUP.md)
-   - Or use the example template: Copy `firebase_options.dart.example` to `lib/firebase_options.dart` and update with your credentials
-   - Run `flutterfire configure` for automatic setup
+Material Design principles
 
-4. **Run the app**
-   ```bash
-   # For mobile development
-   flutter run
-   
-   # For web
-   flutter run -d chrome
-   
-   # For desktop (Windows)
-   flutter run -d windows
-   ```
+Smooth navigation and transitions
 
-## 🏗️ Project Structure
+Splash screen and app branding
 
-```
+Mobile-first responsive layout
+
+🌐 Platform Support
+
+✅ Android
+
+✅ iOS
+
+⚠️ Web & Desktop (experimental / future scope)
+
+📱 Screenshots
+
+Add application screenshots here
+
+🚀 Getting Started
+Prerequisites
+
+Flutter SDK (3.x or higher)
+
+Dart SDK (included with Flutter)
+
+Android Studio / VS Code
+
+Firebase account
+
+Installation
+
+Clone the repository
+
+git clone https://github.com/JawadGit1/jhutput_ride.git
+cd jhutput_ride
+
+
+Install dependencies
+
+flutter pub get
+
+
+Firebase Configuration
+
+⚠️ Firebase configuration files are excluded for security.
+
+Create a Firebase project
+
+Enable:
+
+Firebase Authentication (Email/Password)
+
+Cloud Firestore
+
+Add:
+
+google-services.json (Android)
+
+GoogleService-Info.plist (iOS)
+
+Configure firebase_options.dart using:
+
+flutterfire configure
+
+
+Run the app
+
+flutter run
+
+🏗️ Project Structure
 lib/
-├── main.dart                 # App entry point and main screens
-├── splash_screen.dart        # Splash screen implementation
-├── firebase_options.dart     # Firebase configuration (gitignored)
-└── ...
+├── models/            # Data models
+├── screens/           # UI screens
+├── services/          # Firebase services
+├── widgets/           # Reusable UI components
+└── main.dart          # App entry point
 
-assets/
-└── logo.png                  # App logo
+📦 Dependencies
+Core
 
-android/                      # Android-specific files
-ios/                         # iOS-specific files
-web/                         # Web-specific files
-windows/                     # Windows-specific files
-macos/                       # macOS-specific files
-linux/                       # Linux-specific files
-```
+flutter
 
-## 📦 Dependencies
+firebase_core
 
-### Core Dependencies
-- `flutter`: Cross-platform UI framework
-- `firebase_core`: Firebase SDK for Flutter
-- `firebase_auth`: Firebase authentication
-- `cloud_firestore`: Cloud Firestore database
-- `google_fonts`: Custom fonts integration
-- `url_launcher`: Launch URLs and external apps
+firebase_auth
 
-### Dev Dependencies
-- `flutter_test`: Testing framework
-- `flutter_lints`: Linting rules for Flutter
+cloud_firestore
 
-See [pubspec.yaml](pubspec.yaml) for complete list and versions.
+google_fonts
 
-## 🔐 Security & Privacy
+Dev
 
-- All Firebase API keys and configuration files are excluded from version control
-- Users must configure their own Firebase project
-- Authentication tokens and sensitive data are properly secured
-- Firestore security rules should be configured based on your requirements
+flutter_test
 
-## 🛠️ Configuration
+flutter_lints
 
-### Firebase Setup
-Detailed Firebase configuration instructions are available in [FIREBASE_SETUP.md](FIREBASE_SETUP.md).
+Refer to pubspec.yaml for full details.
 
-### Environment Variables
-- `firebase_options.dart`: Contains Firebase configuration (must be created from template)
-- `google-services.json`: Android Firebase configuration (must be downloaded from Firebase Console)
-- `local.properties`: Local Android SDK paths (auto-generated, gitignored)
+💼 Business Model
 
-## 🧪 Testing
+Peer-to-peer bike sharing
 
-Run tests using:
-```bash
-flutter test
-```
+Distance-based pricing
 
-## 📱 Building for Production
+Offline cash payments (initial phase)
 
-### Android
-```bash
-flutter build apk --release
-# or for app bundle
-flutter build appbundle --release
-```
+City-wise rollout strategy
 
-### iOS
-```bash
-flutter build ios --release
-```
+Low-cost operational model
 
-### Web
-```bash
-flutter build web --release
-```
+🎯 Target Users
 
-### Desktop
-```bash
-# Windows
-flutter build windows --release
+Students
 
-# macOS
-flutter build macos --release
+Office commuters
 
-# Linux
-flutter build linux --release
-```
+Short-distance travelers
 
-## 🤝 Contributing
+Bike owners seeking passive income
 
-Contributions are welcome! Please feel free to submit a Pull Request. For major changes, please open an issue first to discuss what you would like to change.
+📌 Future Enhancements
 
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
+In-app wallet & online payments
 
-## 📄 License
+Admin dashboard
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Ride analytics & reports
 
-## 👨‍💻 Author
+Ratings and reviews
 
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
+Multi-city expansion
 
-## 🙏 Acknowledgments
+🔐 Security & Privacy
 
-- Flutter team for the amazing framework
-- Firebase team for backend services
-- Google Fonts for beautiful typography
-- The open-source community
+Firebase credentials are not committed
 
-## 📞 Support
+Secure authentication using Firebase
 
-If you encounter any issues or have questions:
-- Open an issue on GitHub
-- Check the [Flutter documentation](https://flutter.dev/docs)
-- Review [Firebase documentation](https://firebase.google.com/docs)
+Firestore rules must be configured before production use
 
-## 🔄 Version History
+🤝 Contributing
 
-- **1.0.0** - Initial release
-  - User authentication
-  - Ride posting and browsing
-  - Profile management
-  - Multi-platform support
+This project is primarily for academic and learning purposes. Contributions and suggestions are welcome via issues or pull requests.
 
----
+👥 Team
 
-Made with ❤️ using Flutter
+Shafique Ahmed – Founder, Developer (CEO)
 
+Nizakat Ali – Co-Founder (COO)
+
+📄 License
+
+This project is intended for academic and educational use. Commercial usage requires permission from the authors.
+
+📞 Contact
+
+GitHub: https://github.com/JawadGit1
+
+🔄 Version History
+
+1.0.0
+
+Rider & owner roles
+
+Bike listing and booking
+
+Distance-based fare logic
+
+Firebase integration
+
+JHUTPUT Ride – Affordable, Local & Smart Mobility
